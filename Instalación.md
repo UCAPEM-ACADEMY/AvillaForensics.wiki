@@ -1,5 +1,12 @@
-![Center](https://www.ucapem.group/site/wp-content/uploads/2023/06/Avilla-01.png)
+# Pre-requisitos
 
-Bienvenidos al **Wiki de Tutoría de Avilla Forensics**, su recurso integral para dominar el uso de Avilla Forensics, una herramienta líder en análisis forense digital. Aquí encontrarán un tutorial paso a paso y consejos prácticos diseñados tanto para principiantes como para usuarios avanzados. 
+Es fundamental instalar el siguiente software:
+* [Java](https://www.java.com/es/)
+* [Python](https://www.python.org/downloads/)
 
-Este Wiki está dedicado a ayudarles a familiarizarse con todas las funcionalidades del software, desde la instalación básica hasta el manejo de funciones complejas para investigaciones forenses. Además, se ofrecen ejemplos prácticos y soluciones a problemas comunes para asegurar que puedan aplicar eficazmente Avilla Forensics en sus entornos profesionales. Nuestro objetivo es proporcionarles las herramientas y el conocimiento necesario para que puedan aprovechar al máximo esta poderosa herramienta y avanzar en su carrera de forense digital.
+La instalación de **Avilla Forensics** no es compleja y no se requiere conocimientos avanzados, pero es necesario seguir los siguientes pasos: 
+
+1. Posterior a la descarga del instalador de Avilla Forensics, se debe instalar en la ruta por defecto sin cambiar el nombre del directorio raíz **"C:\Forensics-3.6"**.
+2. .
+3. 
+
