@@ -1,4 +1,6 @@
-![Center](https://www.ucapem.group/site/wp-content/uploads/2023/06/Avilla-01.png)
+<p align="center">
+<img src="https://www.ucapem.group/site/wp-content/uploads/2023/06/Avilla-01.png">
+</p>
 
 Bienvenidos al **Wiki de Tutoría de Avilla Forensics**, su recurso integral para dominar el uso de Avilla Forensics, una herramienta líder en análisis forense digital. Aquí encontrarán un tutorial paso a paso y consejos prácticos diseñados tanto para principiantes como para usuarios avanzados. 
 
