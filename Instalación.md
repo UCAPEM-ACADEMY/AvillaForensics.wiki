@@ -20,5 +20,5 @@ En la versión actual 3.7.1, no es necesario instalar las dependencias, pero en 
 IPED es un software de código abierto que se puede utilizar para procesar y analizar evidencia digital, a menudo incautada en escenas del crimen por las fuerzas del orden o en una investigación corporativa por peritos o examinadores privados.
 
 En Avilla Forensics se ha incorporado IPED, por lo que es necesario realizar una sola instalación mediante la consola de Windows para que funcione correctamente la **Transcripción de Archivos de Audio**, para este efecto, debemos ejecutar la siguiente línea de comando en la consola de windows con permisos de administrador:
-1. pip install huggingsound
+   **pip install huggingsound**
 
