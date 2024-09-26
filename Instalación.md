@@ -2,6 +2,7 @@
 
 Es fundamental instalar el siguiente software:
 * [Java](https://www.java.com/es/)
+* [JDK 11](https://www.oracle.com/eg/java/technologies/javase/jdk11-archive-downloads.html)
 * [Python](https://www.python.org/downloads/)
 
 La instalación de **Avilla Forensics** no es compleja y no se requiere conocimientos avanzados, pero es necesario seguir los siguientes pasos: 
